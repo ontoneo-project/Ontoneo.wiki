@@ -1,4 +1,4 @@
-# OntONeo - Obstetric and Neonatal Ontology
+# Obstetric and Neonatal Ontology
 
 This ontology aims to cover the domain of obstetric and neonatal care. OntONeo  is a collection of entities related to anatomy, embryology and medical specialties related to care of woman and child (gynecology, obstetric, pediatric, neonatology).
 
